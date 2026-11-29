@@ -48,8 +48,8 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TAP_DANCE_SUPER";
             #binding-cells = <0>;
-            tapping-term-ms = <200>;
-            bindings = <&kp LGUI>, <&kp LC(LGUI)>;
+            tapping-term-ms = <400>;
+            bindings = <&kp LGUI>, <&kp LG(LCTRL)>;
         };
     };
 
