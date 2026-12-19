@@ -123,4 +123,14 @@
             >;
         };
     };
+    &mmv_input_listener {
+    fast {
+        layers = <5>;
+        input-processors = <&zip_xy_scaler 5 2>;   // 2,5-fach
+    };
+    slow {
+        layers = <6>;
+        input-processors = <&zip_xy_scaler 1 4>;   // 0,25-fach
+    };
+};
 };
