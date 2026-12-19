@@ -5,15 +5,7 @@
 #include <dt-bindings/zmk/pointing.h>
 #include "keys_de.h"  // Deutsches Layout, Datei liegt in config/
 #include <input/processors.dtsi>
-&mmv_input_listener {
-    fast {
-        layers = <5>;
-        input-processors = <&zip_xy_scaler 5 2>;   // 2,5-fach
-    };
-    slow {
-        layers = <6>;
-        input-processors = <&zip_xy_scaler 1 4>;   // 0,25-fach
-    };
+
 / {
     behaviors {
         #include "macros.dtsi"
@@ -133,3 +125,12 @@
         };
     };
 };
+&mmv_input_listener {
+    fast {
+        layers = <5>;
+        input-processors = <&zip_xy_scaler 5 2>;   // 2,5-fach
+    };
+    slow {
+        layers = <6>;
+        input-processors = <&zip_xy_scaler 1 4>;   // 0,25-fach
+    };
