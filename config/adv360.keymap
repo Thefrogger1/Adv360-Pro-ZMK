@@ -123,7 +123,6 @@
 &trans  &trans  &trans  &trans  &trans          &trans  &mkp MB2  &trans      &trans  &mkp MB1   &trans                  &trans          &trans        &trans           &trans  &trans
             >;
         };
-    };
      Mouse_Fast {
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
