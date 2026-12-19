@@ -7,18 +7,19 @@
 #include <input/processors.dtsi>
 
 / {
-combos {
-            compatible = "zmk,combos";
+    combos {
+        compatible = "zmk,combos";
 
-            combo_mouse_layer {
-                timeout-ms = <50>;
-                key-positions = <30 31>;        // S + D
-                layers = <0>;                   // nur auf Layer 0 aktiv
-                bindings = <&mo 4>;
-                slow-release;
-                require-prior-idle-ms = <150>;
-            };
-};
+        combo_mouse_layer {
+            timeout-ms = <50>;
+            key-positions = <30 31>;        // S + D
+            layers = <0>;                   // nur auf Layer 0 aktiv
+            bindings = <&mo 4>;
+            slow-release;
+            require-prior-idle-ms = <150>;
+        };
+    };
+
     behaviors {
         #include "macros.dtsi"
         #include "version.dtsi"
@@ -32,7 +33,6 @@ combos {
             flavor = "tap-preferred";
             bindings = <&kp>, <&kp>;
         };
-    };
 
         // Hold = Umlaut, Tap = Buchstabe. Nutzung: &umlaut DE_A_UMLAUT DE_A
 
@@ -140,8 +140,9 @@ combos {
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
-        };
-};
+     };
+    };                          // schließt keymap
+};                              // schließt Root, fehlt bei dir
 &mmv_input_listener {
     fast {
         layers = <5>;
@@ -151,5 +152,4 @@ combos {
         layers = <6>;
         input-processors = <&zip_xy_scaler 1 4>;   // 0,25-fach
     };
-};
 };
