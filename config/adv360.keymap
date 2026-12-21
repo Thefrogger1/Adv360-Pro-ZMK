@@ -89,7 +89,7 @@
 &trans  &trans  &kp DE_EURO  &kp DE_AT     &kp DE_EXCL   &kp DE_TILDE  &none                                       &none   &kp DE_SINGLE_QUOTE  &kp DE_AMPERSAND  &kp DE_SECTION    &trans  &trans  &trans
 &trans  &kp N0  &kp N1       &kp N2        &kp N3        &kp N4        &kp N5  &trans  &trans      &trans  &trans  &none   &kp N6               &kp N7            &kp N8            &kp N9  &trans  &trans
 &trans  &none   &none        &kp DE_EQUAL  &kp DE_MINUS  &kp DE_PLUS                   &trans      &trans                  &kp DE_ASTERISK      &kp DE_SLASH      &kp DE_BACKSLASH  &trans  &trans  &trans
-&trans  &trans  &trans       &trans        &trans                      &trans  &to 0   &trans      &trans  &trans  &trans                       &trans            &trans            &trans  &trans  &trans
+&trans  &trans  &trans       &trans        &trans                      &trans  &trans  &trans      &trans  &trans  &trans                       &trans            &trans            &trans  &trans  &trans
             >;
         };
 
