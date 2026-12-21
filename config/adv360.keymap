@@ -144,7 +144,7 @@
             >;
         };
     };                          // schließt keymap
-};                              // schließt Root, fehlt bei dir
+};                              
 &mmv_input_listener {
     fast {
         layers = <5>;
